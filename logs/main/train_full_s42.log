@@ -1,0 +1,128 @@
+7.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 3 0.00s - to python to disable frozen modules.
+7.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.1s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.1s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.1s 7 0.00s - to python to disable frozen modules.
+8.1s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.8s 9 Installing build dependencies ... [?25l[?25hdone
+14.2s 10 Getting requirements to build wheel ... [?25l[?25hdone
+14.4s 11 Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+15.3s 12 Building wheel for fastcoref (pyproject.toml) ... [?25l[?25hdone
+31.3s 13 [31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+31.3s 14 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+31.3s 15 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+31.3s 16 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+31.3s 17 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.[0m[31m
+31.6s 18 [0mfinished
+61.8s 19 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+61.8s 20 I0000 00:00:1795966102.374204      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+62.0s 21 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+62.0s 22 I0000 00:00:1795966102.374204      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+62.0s 23 
+62.0s 24 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+62.0s 25 I0000 00:00:1795966102.374204      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+76.0s 26 config ready | fastcoref available: True
+76.1s 27 utilities ready
+76.1s 28 coref ready
+76.1s 29 dataset ready
+76.2s 30 entity modules ready
+76.2s 31 protector ready
+76.3s 32 model ready
+76.3s 33 trainer ready
+76.4s 34 diagnostics ready
+76.4s 35 train / test functions ready
+76.5s 36 variants: ['full', 'no_entity', 'no_rl', 'plain', 'gate_init', 'xattn', 'ent_loss']
+84.6s 37 train: 132546 pairs written
+84.9s 38 valid: 3000 pairs written
+85.3s 39 test: 8000 pairs written
+85.5s 40 restored 0 files from /kaggle/working/
+85.5s 41 session clock: 12 h limit, stop 30 min early, 11.5 h of usable time left
+85.5s 42 device: cuda
+85.5s 43 Loading dataset from: /kaggle/working/dwiki_csv/train.csv
+88.6s 44 Loading dataset from: /kaggle/working/dwiki_csv/valid.csv
+88.9s 45 Loading dataset from: /kaggle/working/dwiki_csv/test.csv
+89.7s 46 sizes -> train 7000 | val 2000 | test 8000
+89.7s 47 train: 7000 of 132546 rows in the file (simple random sample without replacement (pandas DataFrame.sample), seed 1234)
+89.7s 48 valid: 2000 of 3000 rows in the file (simple random sample without replacement (pandas DataFrame.sample), seed 1235)
+89.7s 49 test: 8000 of 8000 rows in the file (all rows in file order, seed None)
+89.7s 50 Official train/valid/test files. Train: 7000 of 132546 rows; valid: 2000 of 3000; test: 8000 of 8000 (the full official test split). Random draws use pandas DataFrame.sample without replacement with seeds 1234 (train), 1235 (valid), 1236 (test).
+97.3s 51 
+97.3s 52 Dataset audit (validation/test documents against the TRAIN split):
+97.3s 53 n  exact_duplicate_with_train  source_containment>=0.5  source_containment>=0.8  reference_containment>=0.5  reference_containment>=0.8  same_title_as_a_train_doc (informational)  max_source_containment  flagged  source_equals_reference
+97.3s 54 valid  2000.0                         0.0                     97.0                     53.0                       177.0                        82.0                                       49.0                0.958333     94.0                     22.0
+97.3s 55 test   8000.0                         1.0                    378.0                    190.0                       715.0                       273.0                                      259.0                0.960000    328.0                    127.0
+97.3s 56 
+97.3s 57 Per split:
+97.3s 58 n  duplicate_sources_within_split  median_source_words  median_target_words
+97.3s 59 train  7000                               0                   96                   61
+97.3s 60 valid  2000                               0                   97                   60
+97.3s 61 test   8000                               0                   98                   61
+97.3s 62 overlap filter: removed 94 valid documents -> 1906 remain
+97.3s 63 overlap filter: removed 328 test documents -> 7672 remain
+412.9s 64 common vocabulary: 1,412 words (document frequency >= 30)
+416.1s 65 D-SARI implementation: official D_SARI.py sha256 2aa2030f4db2
+416.1s 66 D-SARI implementation: official
+416.1s 67 D-SARI(reference vs itself) = 0.9367 (sanity: should be high)
+416.1s 68 D-SARI port vs authors' implementation on 3 pairs: max abs difference 0.00e+00
+416.1s 69 >>> D-SARI implementation used for all reported numbers: official
+417.6s 70 train: 10.9% of sources contain characters outside the T5 vocabulary
+417.8s 71 test: 9.2% of sources contain characters outside the T5 vocabulary
+6044.9s 72 ========================================================================
+6044.9s 73 run: full_s42 | entity module: True | RL weight: 0.3 | epochs: 5 | selection: last
+6044.9s 74 ========================================================================
+6047.2s 75 source tokens > 512: 12% | target tokens > 400: 3% (both truncated)
+6048.5s 76 trainable params -> T5: 247,577,856 | new modules: 2,299,393
+6048.5s 77 no checkpoint found: starting from scratch
+6048.5s 78 training time budget: 500 min (session time left 590 min, evaluation reserve 90 min)
+7788.5s 79 train averages: {'total_loss': 1.7796, 'gen_loss': 1.5604, 'contrastive': 1.096}
+8175.1s 80 validation: {'dsari': 32.2486, 'dsari_keep': 28.1726, 'dsari_del': 63.8406, 'dsari_add': 4.7326, 'fkgl': 8.977, 'len_ratio': 0.7012, 'copy_rate': 0.3476, 'exact_copy': 0.025, 'grounding': 0.9714, 'fidelity': 0.8658, 'val_loss': 1.4758} | entity gate tanh = 0.0096
+9919.8s 81 train averages: {'total_loss': 1.6096, 'gen_loss': 1.4191, 'contrastive': 0.9526}
+10285.9s 82 validation: {'dsari': 32.7961, 'dsari_keep': 29.4059, 'dsari_del': 63.5154, 'dsari_add': 5.467, 'fkgl': 8.9804, 'len_ratio': 0.6406, 'copy_rate': 0.3707, 'exact_copy': 0.04, 'grounding': 0.971, 'fidelity': 0.871, 'val_loss': 1.4364} | entity gate tanh = 0.0078
+17577.8s 83 train averages: {'total_loss': 1.5412, 'gen_loss': 1.3583, 'contrastive': 0.9142, 'rl_loss': 0.0005, 'reward': 0.5233}
+17968.0s 84 validation: {'dsari': 33.8138, 'dsari_keep': 30.259, 'dsari_del': 65.027, 'dsari_add': 6.1553, 'fkgl': 8.6761, 'len_ratio': 0.6773, 'copy_rate': 0.3142, 'exact_copy': 0.035, 'grounding': 0.9652, 'fidelity': 0.8662, 'val_loss': 1.4309} | entity gate tanh = 0.0061
+24987.6s 85 train averages: {'total_loss': 1.4938, 'gen_loss': 1.3129, 'contrastive': 0.9049, 'rl_loss': -0.0001, 'reward': 0.5299}
+25351.5s 86 validation: {'dsari': 33.1936, 'dsari_keep': 29.8673, 'dsari_del': 63.4356, 'dsari_add': 6.2779, 'fkgl': 8.8106, 'len_ratio': 0.7139, 'copy_rate': 0.3206, 'exact_copy': 0.03, 'grounding': 0.967, 'fidelity': 0.8615, 'val_loss': 1.4292} | entity gate tanh = 0.0079
+32340.1s 87 train averages: {'total_loss': 1.4752, 'gen_loss': 1.2969, 'contrastive': 0.8917, 'rl_loss': -0.0011, 'reward': 0.5295}
+32678.7s 88 validation: {'dsari': 34.1013, 'dsari_keep': 30.7699, 'dsari_del': 65.732, 'dsari_add': 5.8021, 'fkgl': 8.5813, 'len_ratio': 0.642, 'copy_rate': 0.3049, 'exact_copy': 0.03, 'grounding': 0.9656, 'fidelity': 0.8576, 'val_loss': 1.4272} | entity gate tanh = 0.0093
+32684.0s 89 evaluating weights: /kaggle/working/dsm_t5_full_s42_final.pt (selection = last)
+33824.7s 90 
+33824.7s 91 length_penalty tuning on 150 VALIDATION documents:
+33824.7s 92 val_dsari  len_ratio
+33824.7s 93 0.6     37.455      0.409
+33824.7s 94 0.8     37.411      0.416
+33824.7s 95 1.0     37.339      0.439
+33824.7s 96 1.5     37.591      0.461
+33824.7s 97 2.0     37.058      0.514
+33824.7s 98 3.0     36.999      0.578
+33824.7s 99 -> chosen length_penalty = 1.5
+33825.5s 100 evaluating weights: /kaggle/working/dsm_t5_full_s42_final.pt (selection = last)
+41482.6s 101 
+41482.6s 102 generating: stopped at 5580/7672; partial predictions saved
+41482.6s 103 
+41482.6s 104 ========================================================================
+41482.6s 105 session time used: 11.5 h
+41482.6s 106 full seed 42: NOT finished
+41482.6s 107 full seed 43: NOT finished
+41482.6s 108 full seed 44: NOT finished
+41482.6s 109 plain seed 42: NOT finished
+41482.6s 110 plain seed 43: NOT finished
+41482.6s 111 plain seed 44: NOT finished
+41482.6s 112 
+41482.6s 113 Stopped before the session limit. Everything needed to continue is in the work directory (checkpoint, partial predictions, stage caches). To continue: start a new session, keep VARIANTS_TO_RUN and SEEDS, set RESUME_FROM to the saved output of this session, and run the notebook again. Finished runs are skipped.
+41484.1s 114 runs found: {}
+41484.1s 115 no per_doc_*.csv files yet: run section 13 first
+41485.6s 116 Empty DataFrame
+41485.6s 117 Columns: []
+41485.6s 118 Index: []
+41506.0s 119 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+41506.0s 120 cells[i][c] = re.sub('\\\\\|', '|', cell)
+41506.2s 121 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+41506.2s 122 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+41507.1s 123 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+41516.8s 124 [NbConvertApp] Writing 67735378 bytes to __notebook__.ipynb
+41519.9s 125 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+41529.1s 126 [NbConvertApp] Support files will be in __results___files/
+41529.1s 127 [NbConvertApp] Making directory __results___files
+41529.1s 128 [NbConvertApp] Writing 54736159 bytes to __results__.html
