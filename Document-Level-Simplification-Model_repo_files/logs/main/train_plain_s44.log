@@ -1,0 +1,191 @@
+7.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.2s 3 0.00s - to python to disable frozen modules.
+7.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.8s 7 0.00s - to python to disable frozen modules.
+7.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.3s 9 Installing build dependencies ... [?25l[?25hdone
+13.7s 10 Getting requirements to build wheel ... [?25l[?25hdone
+13.9s 11 Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+16.0s 12 Building wheel for fastcoref (pyproject.toml) ... [?25l[?25hdone
+28.1s 13 [31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+28.1s 14 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+28.1s 15 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+28.1s 16 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+28.1s 17 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.[0m[31m
+28.4s 18 [0mfinished
+57.7s 19 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.7s 20 I0000 00:00:1796946640.861151      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+57.9s 21 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.9s 22 I0000 00:00:1796946640.861151      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+57.9s 23 
+57.9s 24 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.9s 25 I0000 00:00:1796946640.861151      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+71.3s 26 config ready | fastcoref available: True
+71.3s 27 utilities ready
+71.4s 28 coref ready
+71.4s 29 dataset ready
+71.5s 30 entity modules ready
+71.5s 31 protector ready
+71.5s 32 model ready
+71.6s 33 trainer ready
+71.6s 34 diagnostics ready
+71.7s 35 train / test functions ready
+71.7s 36 variants: ['full', 'no_entity', 'no_rl', 'plain', 'gate_init', 'xattn', 'ent_loss']
+79.7s 37 train: 132546 pairs written
+80.0s 38 valid: 3000 pairs written
+80.3s 39 test: 8000 pairs written
+94.5s 40 restored 62 files from /kaggle/input/datasets/sagyimahsagyimah/plain-43
+94.5s 41 session clock: 12 h limit, stop 30 min early, 11.5 h of usable time left
+94.5s 42 device: cuda
+104.1s 43 Loading dataset from: /kaggle/working/dwiki_csv/train.csv
+109.5s 44 Loading dataset from: /kaggle/working/dwiki_csv/valid.csv
+109.7s 45 Loading dataset from: /kaggle/working/dwiki_csv/test.csv
+110.6s 46 sizes -> train 7000 | val 2000 | test 8000
+110.6s 47 train: 7000 of 132546 rows in the file (simple random sample without replacement (pandas DataFrame.sample), seed 1234)
+110.6s 48 valid: 2000 of 3000 rows in the file (simple random sample without replacement (pandas DataFrame.sample), seed 1235)
+110.6s 49 test: 8000 of 8000 rows in the file (all rows in file order, seed None)
+110.6s 50 Official train/valid/test files. Train: 7000 of 132546 rows; valid: 2000 of 3000; test: 8000 of 8000 (the full official test split). Random draws use pandas DataFrame.sample without replacement with seeds 1234 (train), 1235 (valid), 1236 (test).
+118.1s 51 
+118.1s 52 Dataset audit (validation/test documents against the TRAIN split):
+118.1s 53 n  exact_duplicate_with_train  source_containment>=0.5  source_containment>=0.8  reference_containment>=0.5  reference_containment>=0.8  same_title_as_a_train_doc (informational)  max_source_containment  flagged  source_equals_reference
+118.1s 54 valid  2000.0                         0.0                     97.0                     53.0                       177.0                        82.0                                       49.0                0.958333     94.0                     22.0
+118.1s 55 test   8000.0                         1.0                    378.0                    190.0                       715.0                       273.0                                      259.0                0.960000    328.0                    127.0
+118.1s 56 
+118.1s 57 Per split:
+118.1s 58 n  duplicate_sources_within_split  median_source_words  median_target_words
+118.1s 59 train  7000                               0                   96                   61
+118.1s 60 valid  2000                               0                   97                   60
+118.1s 61 test   8000                               0                   98                   61
+118.1s 62 overlap filter: removed 94 valid documents -> 1906 remain
+118.1s 63 overlap filter: removed 328 test documents -> 7672 remain
+123.1s 64 loaded coref cache: /kaggle/working/coref_train_7000.json
+123.1s 65 loaded coref cache: /kaggle/working/coref_valid_1906.json
+123.1s 66 loaded coref cache: /kaggle/working/coref_test_7672.json
+123.2s 67 common vocabulary: 1,412 words (document frequency >= 30)
+125.9s 68 D-SARI implementation: official D_SARI.py sha256 2aa2030f4db2
+125.9s 69 D-SARI implementation: official
+125.9s 70 D-SARI(reference vs itself) = 0.9367 (sanity: should be high)
+125.9s 71 D-SARI port vs authors' implementation on 3 pairs: max abs difference 0.00e+00
+125.9s 72 >>> D-SARI implementation used for all reported numbers: official
+128.3s 73 train: 10.9% of sources contain characters outside the T5 vocabulary
+128.4s 74 test: 9.2% of sources contain characters outside the T5 vocabulary
+128.4s 75 zero-shot predictions loaded from cache: /kaggle/working/zero_shot_test_a61879ffa7.csv
+128.5s 76 ========================================================================
+128.5s 77 run: plain_s44 | entity module: False | RL weight: 0.0 | epochs: 5 | selection: last
+128.5s 78 ========================================================================
+133.2s 79 source tokens > 512: 12% | target tokens > 400: 3% (both truncated)
+134.2s 80 trainable params -> T5: 247,577,856 | new modules: 0
+136.5s 81 no checkpoint found: starting from scratch
+136.5s 82 training time budget: 599 min (session time left 689 min, evaluation reserve 90 min)
+1655.1s 83 train averages: {'total_loss': 1.5607, 'gen_loss': 1.5607, 'contrastive': 0.0}
+2002.0s 84 validation: {'dsari': 30.2369, 'dsari_keep': 26.7977, 'dsari_del': 59.71, 'dsari_add': 4.203, 'fkgl': 9.2214, 'len_ratio': 0.7489, 'copy_rate': 0.3691, 'exact_copy': 0.04, 'grounding': 0.9718, 'fidelity': 0.8721, 'val_loss': 1.4716} | entity gate tanh = None
+3548.9s 85 train averages: {'total_loss': 1.4102, 'gen_loss': 1.4102, 'contrastive': 0.0}
+3899.3s 86 validation: {'dsari': 31.5055, 'dsari_keep': 28.2538, 'dsari_del': 61.4525, 'dsari_add': 4.8103, 'fkgl': 8.6483, 'len_ratio': 0.6503, 'copy_rate': 0.3373, 'exact_copy': 0.04, 'grounding': 0.971, 'fidelity': 0.8693, 'val_loss': 1.437} | entity gate tanh = None
+5444.8s 87 train averages: {'total_loss': 1.3532, 'gen_loss': 1.3532, 'contrastive': 0.0}
+5773.5s 88 validation: {'dsari': 33.0128, 'dsari_keep': 30.1242, 'dsari_del': 63.8588, 'dsari_add': 5.0553, 'fkgl': 8.53, 'len_ratio': 0.6405, 'copy_rate': 0.3333, 'exact_copy': 0.035, 'grounding': 0.9683, 'fidelity': 0.8641, 'val_loss': 1.4258} | entity gate tanh = None
+7318.7s 89 train averages: {'total_loss': 1.3158, 'gen_loss': 1.3158, 'contrastive': 0.0}
+7676.6s 90 validation: {'dsari': 32.5816, 'dsari_keep': 30.2548, 'dsari_del': 62.3695, 'dsari_add': 5.1205, 'fkgl': 8.7138, 'len_ratio': 0.6936, 'copy_rate': 0.357, 'exact_copy': 0.035, 'grounding': 0.9693, 'fidelity': 0.8664, 'val_loss': 1.4255} | entity gate tanh = None
+9203.4s 91 train averages: {'total_loss': 1.2906, 'gen_loss': 1.2906, 'contrastive': 0.0}
+9543.7s 92 validation: {'dsari': 33.9366, 'dsari_keep': 30.8986, 'dsari_del': 64.799, 'dsari_add': 6.1122, 'fkgl': 8.4012, 'len_ratio': 0.6428, 'copy_rate': 0.3205, 'exact_copy': 0.03, 'grounding': 0.9714, 'fidelity': 0.8637, 'val_loss': 1.4258} | entity gate tanh = None
+9548.9s 93 evaluating weights: /kaggle/working/dsm_t5_plain_s44_final.pt (selection = last)
+10811.0s 94 
+10811.0s 95 length_penalty tuning on 150 VALIDATION documents:
+10811.0s 96 val_dsari  len_ratio
+10811.0s 97 0.6     37.398      0.431
+10811.0s 98 0.8     37.358      0.437
+10811.0s 99 1.0     37.248      0.447
+10811.0s 100 1.5     37.123      0.481
+10811.0s 101 2.0     37.700      0.525
+10811.0s 102 3.0     37.269      0.599
+10811.0s 103 -> chosen length_penalty = 2.0
+10811.7s 104 evaluating weights: /kaggle/working/dsm_t5_plain_s44_final.pt (selection = last)
+21929.6s 105 
+21929.6s 106 ======================================================
+21929.6s 107 dsari: 35.5073
+21929.6s 108 dsari_keep: 32.0787
+21929.6s 109 dsari_del: 67.1875
+21929.6s 110 dsari_add: 7.2558
+21929.6s 111 fkgl: 9.6094
+21929.6s 112 len_ratio: 0.5642
+21929.6s 113 copy_rate: 0.4227
+21929.6s 114 exact_copy: 0.0567
+21929.6s 115 grounding: 0.9906
+21929.6s 116 entity_retention: 0.7121
+21929.6s 117 pronoun_anchor: 0.896
+21929.6s 118 fidelity: 0.8766
+21929.6s 119 dsari_mean: 35.5073
+21929.6s 120 dsari_lo: 35.1136
+21929.6s 121 dsari_hi: 35.887
+21929.6s 122 n_docs: 7672
+21929.6s 123 dsari_impl: official
+21929.6s 124 length_penalty: 2.0
+21929.6s 125 fkgl_ref: 8.4811
+21929.6s 126 ======================================================
+21935.4s 127 
+21935.4s 128 Length diagnostics - plain_s44 (training cap = 400 target tokens):
+21935.4s 129 n  pred_len_ratio  ref_len_ratio  pred_over_ref_len  pred_tok_median  pct_pred_near_cap  pct_ref_over_cap  copy_rate   dsari
+21935.4s 130 src 3-82 tok      1927           1.007          2.869              0.798             40.0              0.000             0.006      0.488  34.280
+21935.4s 131 src 83-161 tok    1915           0.635          0.987              0.921             73.0              0.000             0.013      0.448  35.050
+21935.4s 132 src 162-315 tok   1916           0.411          0.609              1.080             82.0              0.000             0.018      0.390  35.410
+21935.4s 133 src 316-1456 tok  1914           0.201          0.366              0.934             85.0              0.001             0.072      0.365  37.298
+21935.4s 134 ALL               7672           0.564          1.211              0.933             68.0              0.000             0.027      0.423  35.507
+21959.2s 135 [shuffle test - plain_s44: fine-tuned] docs=200 | true 1.400 | shuffled 2.729 | gap +1.329 -> decoder clearly reads the source
+23053.7s 136 
+23053.7s 137 Baselines vs model on 7672 documents (reference FKGL 8.48, source FKGL 11.48; D-SARI implementation: official):
+23053.7s 138 D-SARI   CI_lo   CI_hi    keep     del    add    FKGL  len_ratio  fidelity  entity_retention
+23053.7s 139 copy source                         6.048   5.884   6.210  18.145   0.000  0.000  11.480      1.000     1.000             1.000
+23053.7s 140 lead-k (reference length, oracle)  31.857  31.515  32.188  37.131  58.438  0.000  10.980      0.628     0.908             0.793
+23053.7s 141 lead-k (model length)              30.190  29.908  30.460  28.841  61.727  0.000  11.111      0.522     0.886             0.725
+23053.7s 142 zero-shot flan-t5                  31.826  31.587  32.066  21.769  72.707  1.001  10.510      0.284     0.800             0.522
+23053.7s 143 fine-tuned (plain_s44)             35.507  35.114  35.887  32.079  67.187  7.256   9.609      0.564     0.877             0.712
+23054.8s 144 [plain_s44] done in 382 min | D-SARI 35.51 [35.11, 35.89]
+23055.0s 145 
+23055.0s 146 ========================================================================
+23055.0s 147 session time used: 6.4 h
+23055.0s 148 plain seed 44: finished
+23055.2s 149 runs found: {'full': [42, 43], 'plain': [42, 43, 44]}
+23055.2s 150 
+23055.2s 151 Test set, mean ± sd over seeds:
+23055.2s 152 seeds         dsari    dsari_keep     dsari_del    dsari_add         fkgl    len_ratio     fidelity entity_retention pronoun_anchor
+23055.2s 153 full      2  35.91 ± 0.18  32.26 ± 0.09  68.52 ± 0.42  6.95 ± 0.04  9.64 ± 0.04  0.49 ± 0.02  0.87 ± 0.00      0.68 ± 0.01    0.89 ± 0.00
+23055.2s 154 plain     3  36.08 ± 0.50  32.19 ± 0.14  69.08 ± 1.64  6.97 ± 0.26  9.60 ± 0.02  0.49 ± 0.06  0.87 ± 0.01      0.68 ± 0.03    0.89 ± 0.01
+23056.8s 155 
+23056.8s 156 Paired contrasts (computed on seeds common to both variants, i.e. seed-matched; Holm across the primary-metric contrasts only):
+23056.8s 157 contrast           metric  seeds    diff   ci_lo   ci_hi      p seeds_favouring_first  p_holm
+23056.8s 158 full - plain            dsari      2 -0.4525 -0.5909 -0.3146 0.0002                   0/2  0.0004
+23056.8s 159 full - plain       dsari_keep      2  0.0094 -0.1827  0.1986 0.9576                   1/2     NaN
+23056.8s 160 full - plain        dsari_del      2 -1.4972 -1.7301 -1.2712 0.0002                   0/2     NaN
+23056.8s 161 full - plain        dsari_add      2  0.1304  0.0052  0.2507 0.0412                   2/2     NaN
+23056.8s 162 full - plain entity_retention      2  0.0267  0.0235  0.0300 0.0002                   0/2     NaN
+23056.8s 163 full - plain   pronoun_anchor      2  0.0054  0.0014  0.0096 0.0120                   0/2  0.0120
+23056.8s 164 
+23056.8s 165 Baselines (same test set, same metric):
+23056.8s 166 D-SARI   CI_lo   CI_hi    keep     del    add    FKGL  len_ratio  fidelity  entity_retention
+23056.8s 167 copy source                         6.048   5.884   6.210  18.145   0.000  0.000  11.480      1.000     1.000             1.000
+23056.8s 168 lead-k (reference length, oracle)  31.857  31.515  32.188  37.131  58.438  0.000  10.980      0.628     0.908             0.793
+23056.8s 169 lead-k (model length)              30.778  30.495  31.051  28.817  63.516  0.000  11.112      0.486     0.877             0.701
+23056.8s 170 zero-shot flan-t5                  31.826  31.587  32.066  21.769  72.707  1.001  10.510      0.284     0.800             0.522
+23056.8s 171 
+23056.8s 172 Entity gate tanh(g) per run (0 = module inert): {'full_s42': 0.009, 'full_s43': 0.009}
+23059.0s 173 mean  docs_with_pronouns
+23059.0s 174 full_s42           0.8916              2515.0
+23059.0s 175 REFERENCE          0.8878              3040.0
+23059.0s 176 zero-shot flan-t5  0.8465               618.0
+23059.0s 177 full_s43           0.8866              2368.0
+23059.0s 178 plain_s42          0.8829              2284.0
+23059.0s 179 plain_s43          0.8816              2226.0
+23059.0s 180 plain_s44          0.8960              2664.0
+23068.8s 181 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+23068.8s 182 cells[i][c] = re.sub('\\\\\|', '|', cell)
+23068.9s 183 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+23068.9s 184 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+23069.7s 185 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+23069.8s 186 [NbConvertApp] Writing 903614 bytes to __notebook__.ipynb
+23072.3s 187 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+23073.5s 188 [NbConvertApp] Support files will be in __results___files/
+23073.5s 189 [NbConvertApp] Making directory __results___files
+23073.5s 190 [NbConvertApp] Making directory __results___files
+23073.5s 191 [NbConvertApp] Writing 1400938 bytes to __results__.html
