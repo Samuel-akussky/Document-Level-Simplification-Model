@@ -1,0 +1,124 @@
+{
+  "tag": "full_s42",
+  "time_utc": "2026-11-06 23:28:29",
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.3",
+    "sentence_transformers": "5.7.0",
+    "fastcoref": null,
+    "nltk": "3.9.1",
+    "textstat": [
+      0,
+      7,
+      13
+    ],
+    "numpy": "2.1.3",
+    "pandas": "2.3.3"
+  },
+  "deterministic_algorithms": true,
+  "config": {
+    "work_dir": "/kaggle/working",
+    "run_tag": "full_s42",
+    "model_name": "google/flan-t5-base",
+    "prefix": "Simplify this document so that a child can understand it: ",
+    "use_entity_module": true,
+    "d_model": 768,
+    "d_entity": 256,
+    "n_heads": 8,
+    "max_source_len": 512,
+    "max_target_len": 400,
+    "max_entities": 32,
+    "max_mentions_per_entity": 16,
+    "contrastive_tau": 0.1,
+    "normalize_quotes": true,
+    "protect_unknown_chars": true,
+    "max_protect_slots": 90,
+    "gamma_gen": 1.0,
+    "gamma_coh": 0.2,
+    "gamma_rl": 0.3,
+    "lr_t5": 0.0001,
+    "lr_new": 0.0003,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1.0,
+    "batch_size": 2,
+    "grad_accum_steps": 8,
+    "eval_batch_size": 4,
+    "num_epochs": 5,
+    "gradient_checkpointing": true,
+    "max_oom_skips": 50,
+    "selection": "last",
+    "keep_final_weights": true,
+    "delete_checkpoint_on_finish": true,
+    "rl_start_epoch": 2,
+    "rl_every": 4,
+    "rl_docs_per_step": 2,
+    "rl_num_samples": 4,
+    "rl_max_new_tokens": 200,
+    "rl_temperature": 1.0,
+    "rl_top_p": 0.9,
+    "lambda_dsari": 0.5,
+    "lambda_clarity": 0.15,
+    "lambda_fidelity": 0.1,
+    "lambda_grounding": 0.1,
+    "lambda_coref": 0.15,
+    "use_coref_reward": true,
+    "cpwd_set": "596 words (sha256 59ef4c860dc7)",
+    "max_syllables": 3,
+    "target_grade_level": 3,
+    "max_sentence_length": 15,
+    "common_vocab_min_count": 30,
+    "gen_max_new_tokens": 400,
+    "gen_num_beams_val": 1,
+    "gen_num_beams_test": 4,
+    "gen_length_penalty": 1.0,
+    "lp_grid": [
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "tune_docs": 150,
+    "no_repeat_ngram": 3,
+    "val_gen_samples": 200,
+    "shuffle_test_docs": 200,
+    "n_boot": 5000,
+    "overlap_containment_threshold": 0.8,
+    "filter_overlap": true,
+    "seed": 42,
+    "ckpt_every_steps": 200,
+    "max_training_secs": 39600,
+    "coref_max_tokens_in_batch": 8000
+  },
+  "data": {
+    "train": {
+      "sha256": "9a2bf3920875247beb637e8066f048d36439cfc375fdfca087acb06e998f7abd",
+      "rows_used": 7000
+    },
+    "valid": {
+      "sha256": "d972d0afb2987eb9425c9b3276aadce1397f3e7cd313a0aa5283196e50e122c1",
+      "rows_used": 1906
+    },
+    "test": {
+      "sha256": "c1949ec4662db129465743e5fac7b859f06b57588493fa266af774d662ae7afb",
+      "rows_used": 963
+    }
+  },
+  "huggingface_commits": {
+    "biu-nlp/f-coref": [
+      "d5a382c8bfe1105cee1a73007525ee08ab693d9a",
+      "e91dfff12879495d882ba9460d0c5d5dd44ade59"
+    ],
+    "sentence-transformers/all-MiniLM-L6-v2": [
+      "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    ],
+    "google/flan-t5-base": [
+      "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2"
+    ]
+  },
+  "dsari_implementation": "official",
+  "dsari_detail": "official D_SARI.py sha256 2aa2030f4db2"
+}

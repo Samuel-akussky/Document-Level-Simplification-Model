@@ -1,0 +1,39 @@
+{
+  "tag": "no_rl_s42",
+  "variant": "no_rl",
+  "seed": 42,
+  "use_entity_module": true,
+  "gamma_rl": 0.0,
+  "num_epochs": 5,
+  "epochs_run": 5,
+  "selection": "last",
+  "length_penalty": 1.0,
+  "entity_gate_final": 0.00922437198460102,
+  "test": {
+    "dsari": 35.05892176291726,
+    "dsari_keep": 31.077590805807336,
+    "dsari_del": 67.82837769899682,
+    "dsari_add": 6.27079678394763,
+    "fkgl": 9.615450472503497,
+    "len_ratio": 0.4845526460262424,
+    "copy_rate": 0.4739405627256094,
+    "exact_copy": 0.07268951194184839,
+    "grounding": 0.9924815701953836,
+    "entity_retention": 0.6978648179306073,
+    "fidelity": 0.872216036139,
+    "dsari_mean": 35.05892176291726,
+    "dsari_lo": 33.999709526093795,
+    "dsari_hi": 36.16689292940088,
+    "n_docs": 963,
+    "dsari_impl": "official",
+    "length_penalty": 1.0,
+    "fkgl_ref": 8.397572279341608
+  },
+  "shuffle_after": {
+    "true_loss": 1.3648071652650833,
+    "shuffled_loss": 2.7860850429534914,
+    "gap": 1.421277877688408,
+    "verdict": "decoder clearly reads the source"
+  },
+  "minutes": 220.12387037277222
+}
